@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Bootstrap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+    />
+</head>
+<body>
+
+<!-- 1. NAVBAR --> 
+  <nav class="navbar p-0 navbar-expand-lg sticky-top">
+    <!-- <img class="logo" src="images/logo.jpg" alt="logo"> -->
+    
+    <div class="container">
+      <!-- <div class="container-fluid">  -->
+      <a class="navbar-brand" href="#">
+        <img src="/images/logo.jpg" alt="Bootstrap" width="50" height="50">
+      </a>
+      <button class="navbar-toggler" data-bs-theme="dark" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- </div> -->
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav mb-lg-0 mt-sm-1" id="ul-navbar">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#porqueelegirnos">Porque Elegirnos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#serviciosparaempresas">Servicios para Empresas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#serviciosparapersonas">Servicios para Personas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#nuestroequipo">Nuestro Equipo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#novedades">Novedades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#footer">Contacto</a></li>
+        </ul>
+      </div>
+      <!-- <img class="logo" src="images/logo.jpg" alt="logo"> -->
+    </div>
+     
+      <!-- <img class="logo" src="images/logo.jpg" alt="logo"> -->
+  </nav>
+
+    
+
+      <section   id="inicio">
+
+          <img class="img-fluid" src="/images/front.jpg" alt="fotoInicio">
+          <div id="frontcard"> 
+            <h1>Estudio Bessent & Asociados</h1>
+            <h3>Asesoramiento legal y fiscal profesional para que puedas enfocarte en hacer crecer tu negocio.</h3>
+          </div>
+      </section>
+      
+    <main> 
+
+      <section id="porqueelegirnos">           
+
+            <div class="tarjeta">
+              <div class="barradecorativa"></div>
+              <div class="textotarjeta">
+                <h2>Contenido #1</h2>
+              </div>
+            </div>
+          
+      </section> 
+
+      <section class="barravertical"></section>
+
+      <section id="serviciosparaempresas">
+        
+             <ul class="ulservicios">
+                <li class="long_wide">     
+                    <h2 class="tituloFoto">EMPRESAS</h2>            
+                    <img src="/images/empresa.jpg" alt="fotoEmpresa">                 
+                </li>
+                <li class="long">                 
+                    <button class="accordion">Planificación Tributaria</button>
+                      <div class="panel">
+                        <p>Adaptándonos y adelantándonos a los cambios normativos y regulatorios, ofrecemos servicios de planificación tributaria nacional e internacional de primer nivel. Nuestros contadores y abogados elaboran análisis y diagnósticos estratégicos en relación a las políticas tributarias empresariales.</p>
+                      </div>
+
+                    <button class="accordion">Promoción de Inversiones</button>
+                      <div class="panel">
+                        <p>Gestión integral de los beneficios del régimen COMAP para empresas. Asesoramos en la elaboración, presentación y seguimiento de proyectos ante la Comisión de Aplicación de la Ley de Inversiones (COMAP). Gestión integral de los beneficios del régimen COMAP para empresas. Asesoramos en la elaboración, presentación y seguimiento de proyectos ante la Comisión de Aplicación de la Ley de Inversiones (COMAP).</p>
+                      </div>
+
+                    <button class="accordion">Gestión Contable y Laboral</button>
+                      <div class="panel">
+                        <p>Preparación de Estados Financieros, elaboración de informes y reportes de gestión, mantenimiento de registros contables y actualización de libros sociales, liquidación y pago de impuestos, asesoramiento fiscal, liquidación de remuneraciones y cargas sociales, entre otros.</p>
+                      </div>
+                      
+                    <button class="accordion">Auditoría</button>
+                      <div class="panel">
+                        <p>Nuestro equipo de profesionales cuenta con solvencia técnica, actualizándose constantemente en la normativa vigente. Cuenta con amplia experiencia en la realización de servicios de auditoría externa e interna en organizaciones de todos los sectores de actividad.</p>
+                      </div>
+                </li>
+                
+              </ul>    
+        
+      </section>
+
+      <section id="serviciosparapersonas">
+        
+             <ul class="ulservicios">
+                <li class="long_wide">
+                    <h2 class="tituloFoto">PERSONAS</h2>                 
+                    <img src="/images/familia.jpg" alt="fotoFamilia">                 
+                </li>
+                <li class="long">                 
+                    <button class="accordion">Liquidación de Impuestos Anuales</button>
+                      <div class="panel">
+                        <p>Te ayudemos con las tareas administrativas que te restan tiempo y generan estrés: liquidación de impuestos anuales (IRPF, Fonasa, IASS).</p>
+                      </div>
+
+                    <button class="accordion">Finanzas Personales</button>
+                      <div class="panel">
+                        <p>Te asesoramos  acerca de las alternativas de inversión mas rentables para que puedas maximizar el rendimiento de tu patrimonio minimizando los riesgos.</p>
+                      </div>
+
+                    <button class="accordion">Obras y Reformas</button>
+                      <div class="panel">
+                        <p>Te ayudamos desde el principio hasta el final de tu obra o reforma con todas las gestiones necesarias: aperturas, cierres, liquidaciones, trámites ante organismos como BPS y DGI. Nos especializamos en simplificar lo difícil para que tu única preocupación sea disfrutar de tu proyecto terminado.</p>
+                      </div>
+                      
+                    <button class="accordion">Jurídico Notarial</button>
+                      <div class="panel">
+                        <p>Te asistimos en litigios civiles y laborales, derecho sucesorio, compra-venta y escrituración de inmuebles, vehiculos y más.</p>
+                      </div>
+                </li>
+                
+              </ul>    
+        
+      </section> 
+
+      <section id="nuestroequipo">
+        
+              <ul class="ulequipo">
+                <li class="liequipo">                  
+                    <img src="/images/prof1.jpg" alt="">                  
+                </li>
+                <li class="liequipo">                  
+                    <img src="/images/prof2.jpg" alt="">  
+                    <p>Cra. Tota</p>                  
+                </li>           
+                <li class="liequipo">                  
+                    <img src="/images/prof3.jpg" alt="">                    
+                </li>
+                <!-- <li class="liequipo">                  
+                    
+                </li> -->
+                <!-- <li class="liequipo">
+                  <div class="equipo">
+                    <h2>Nuestro Equipo</h2>
+                    <p>Contamos con profesionales experimentados y comprometidos, especializados en las áreas contable, fiscal, jurídica y notarial, siempre dispuestos a brindarte atención directa y personalizada.</p>
+                    <p style="text-align: center;">Cr. Jorge Bessent</p>
+                  </div>  
+                </li> -->
+                                 
+              </ul>
+        
+      </section>  
+
+      <section id="testimonios">
+        <!-- <div class="formatohoja"> -->
+          <!-- <div class="panel"></div> -->
+          <!-- <div class="barravertical"></div> -->
+          <ul class="ultestimonios">
+                <!-- <li class="titulotestimonios">
+                  <h2 class="textotitulotestimonios">CONFIAN EN NOSOTROS</h2>                  
+                </li> -->
+
+                <li class="litestimonios">                  
+                    <img src="/images/Bubba Gump.jpg" alt=""> 
+                    <p class="opinioncliente">“Excelente servicio.. Un equipo profesional. Muy recomendados.Su enfoque estratégico nos ayudó a crecer.”</p>
+                    <p class="resumencliente">Cliente Satisfecho</p> 
+                    <p class="cliente">Accionista, BUBBA GUMP CO.</p>                
+                </li>
+                <li class="litestimonios">                  
+                    <img src="/images/cyberdyne.png" alt="">
+                    <p class="opinioncliente">“Un trabajo excepcional. Los resultados hablan por sí mismos. ¡Volveremos!”</p>
+                    <p class="resumencliente">Cliente Entusiasmado</p> 
+                    <p class="cliente">Gerente IA, CYBERDYNE SYSTEMS  </p>
+                </li>           
+                
+                                 
+          </ul>
+
+
+
+        <!-- </div> -->
+      </section>  
+
+      <section id="novedades">
+
+<!-- Swiper -->
+      <div class="container"> 
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      <div class="swiper-container mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <section class="card p-3">
+          <img src="/images/dgi5.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">DGI presenta su primer Plan de Gestión del Cumplimiento Tributario</h5>
+            <!-- <p class="card-text">Por Resolución Nº 2358/2026 se aprobó el Plan de Gestión del Cumplimiento Tributario (PGCT) 2026-2027 de la DGI.</p> -->
+            <a href="https://www.gub.uy/direccion-general-impositiva/comunicacion/noticias/dgi-presenta-su-primer-plan-gestion-del-cumplimiento-tributario" target="_blank" class="btn-solid theme-primary">Ir al artículo</a>
+          </div>
+        </section>
+        </div>
+        <div class="swiper-slide">
+          <section class="card p-3">
+          <img src="/images/DGI4.jpeg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Régimen de Impatriados: nuevas opciones de tributación</h5>
+            <!-- <p class="card-text">La Dirección General Impositiva informa sobre las nuevas opciones de tributación aplicables a partir del 1.º de enero de 2026.</p> -->
+            <a href="https://www.gub.uy/direccion-general-impositiva/comunicacion/noticias/regimen-impatriados-nuevas-opciones-tributacion" target="_blank" class="btn-solid theme-primary">Ir al artículo</a>
+          </div>
+        </section>
+        </div>
+        <div class="swiper-slide">
+          <section class="card p-3"> 
+          <img src="/images/DGI1.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Facturación electrónica 28/10/2026</h5>
+            <!-- <p class="card-text">Certificado público de DGI y los de la autoridad Certificadora</p> -->
+            <a href="https://www.gub.uy/direccion-general-impositiva/comunicacion/noticias/certificado-publico-dgi-autoridad-certificadora" target="_blank" class="btn-solid theme-primary btn-lg">Ir al artículo</a>
+          </div>
+        </section>
+        </div>
+        <div class="swiper-slide">
+          <section class="card p-3">
+          <img src="/images/DGI2.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">XIV Jornadas Tributarias 26/10/2026</h5>
+            <!-- <p class="card-text">Las XIV Jornadas Tributarias pusieron en diálogo los desafíos del sistema tributario y la gestión de la DGI</p> -->
+            <a href="https://www.gub.uy/direccion-general-impositiva/comunicacion/noticias/xiv-jornadas-tributarias-pusieron-dialogo-desafios-del-sistema-tributario" target="_blank" class="btn-solid theme-primary">Ir al artículo</a>
+          </div>
+        </section>
+        </div>
+        <div class="swiper-slide">
+          <section class="card p-3">
+          <img src="/images/DGI3.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Impuesto Mínimo Complementario 26/10/2026</h5>
+            <!-- <p class="card-text">Impuesto Mínimo Complementario Doméstico: condiciones para solicitar la compensación a que refiere el Decreto 206/026</p> -->
+            <a href="https://www.gub.uy/direccion-general-impositiva/comunicacion/noticias/impuesto-minimo-complementario-domestico-condiciones-para-solicitar" target="_blank" class="btn-solid theme-primary">Ir al artículo</a>
+          </div>
+        </section>
+        </div>
+        <div class="swiper-slide">
+          <section class="card p-3">
+          <img src="/images/DGI6.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Contribuyentes de IVA 13/10/2026</h5>
+            <!-- <p class="card-text">Gestión temprana para facilitar la regularización de incumplimientos tributarios.</p> -->
+            <a href="https://www.gub.uy/direccion-general-impositiva/comunicacion/noticias/contribuyentes-iva-gestion-temprana-para-facilitar-regularizacion" target="_blank" class="btn-solid theme-primary btn-lg">Ir al artículo</a>
+          </div>
+        </section>
+        </div>
+        
+      </div>
+      </div>
+      </div>
+
+</section> 
+
+       
+      <section id="footer">
+        <!-- <div class="formatohoja"> -->
+          <!-- <div class="panel"></div> -->
+          <!-- <div class="barravertical"></div> -->
+        <!-- </div>       -->
+      </section>
+
+    
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+<script src="javas.js"></script>
+<!-- Swiper JS -->
+    
+
+
+</body>
+</html>    
