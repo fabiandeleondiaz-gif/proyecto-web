@@ -11,6 +11,10 @@ html{
   scroll-behavior: smooth;
 }
 
+.navbar-toggler:active{
+  border: none;
+}
+
 body {
   /* position:relative; */
   font-family: 'Inter';
@@ -74,6 +78,11 @@ body {
   /* margin: 8px; */
 }
 
+#btnContacto{
+  background-color: #1c294a;
+  color:white;
+}
+
 /* ===================================================
    SOLUCIÓN - Bloque 6: hover y logo
    =================================================== */
@@ -111,7 +120,7 @@ main {
   grid-template-rows: repeat(8,92vh);
 }
 
-.barravertical{
+.barravertical1{
   
   background-color: #253864;
   max-width: 12vw;
