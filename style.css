@@ -12,7 +12,7 @@ html{
 }
 
 .navbar-toggler:active{
-  border: none;
+  border: none !important
 }
 
 body {
