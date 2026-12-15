@@ -49,7 +49,7 @@ for (i = 0; i < acc.length; i++) {
 
 	  },
 
-	  680: {
+	  650: {
 		slidesPerView: 2,
 		// spaceBetween: 40,
 	  },

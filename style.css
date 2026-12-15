@@ -19,18 +19,11 @@ html{
 }
 
 body {
-  /* position:relative; */
   font-family: 'Inter';
   max-width: 100;
   overflow-x: hidden;
-  /* background-color: #C7D9DE; */
-  /* background:#fdf4e7; */
   background: white;
   color:#000;
-  /* display:flex; */
-  /* justify-content:center; */
-  /* align-items:center; */
-  /* min-height: 100vh; */
 }
 
 
@@ -52,13 +45,6 @@ body {
   min-height: 8vh;
 
   }
-
-  
-
-/* .navbar-toggler{
-  border-color: #f5f6f8;
-  justify-content: center;
-} */
 
 
 #ul-navbar {
@@ -99,15 +85,7 @@ body {
 }
 
 .logo img{
-  /* color: white; */
-  /* font-size: 22px; */
-  /* font-weight: 700; */
-  /* letter-spacing: 0.3px; */
-  /* height: 8vh; */
-  /* width: auto; */
-  /* margin: 2vh; */
   padding: 0;
-
  }
 
  
@@ -119,7 +97,7 @@ body {
 main {
   display: grid;
   /* grid-template-columns: 1fr; */
-  grid-template-columns: 88vw 12vw;
+  grid-template-columns: 100vw;
   grid-template-rows: repeat(8,92vh);
 }
 
@@ -146,13 +124,14 @@ main {
   align-content: center;
   text-align: center;
   position: relative;
+  background-color: #253864;
   } 
 
 
 #inicio img{
-  max-width: 100vw; 
-  height: auto;
-  display: block;
+  width: 100; 
+  height: 100;
+  object-fit:cover;
   }
  
 #frontcard{
@@ -167,7 +146,7 @@ main {
  #inicio h1{
   font-family:'Nanum Myeongjo',Georgia,"Times New Roman",serif ;
   text-transform: uppercase;
-  font-size: 45px;
+  font-size:2.5em;
   line-height: 1.8em;
   /* color: #0F172A; */
   color: white;
@@ -274,9 +253,9 @@ main {
 
 
 
- #footer{
+ #piePagina{
   scroll-margin-top: 8vh;
-  /* height: 92vh; */
+  height: 92vh;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -305,16 +284,16 @@ section ul .long_wide{
   text-decoration:none;
   color:#000;
   /* background:#ffc; */
-  background: snow;
-  padding:1em;
-  box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7);
+  background: white;
+  /* padding:1em; */
+  /* box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7); */
   text-align: center;
 }
 
 section ul .long_wide img{
   /* grid-row: span 2; */
   /* grid-column: span 2; */
-  max-height: 65vh;
+  max-height: 60vh;
   width: auto;
   margin-top: 8px;
 }
@@ -347,12 +326,12 @@ section ul h4{
   background-color: #253864;
   color: white;
   cursor: pointer;
-  padding: 18px;
+  padding: 1em;
   width: 100%;
   border: none;
   text-align: left;
   outline: none;
-  font-size: 15px;
+  font-size: 1em;
   transition: 0.4s;
   box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7);
 }
@@ -381,6 +360,7 @@ section ul h4{
   padding: 0 18px;
   background-color: white;
   max-height: 0;
+  font-size: 1em;
   overflow: hidden;
   transition: max-height 0.2s ease-out;
   box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7);
@@ -412,72 +392,22 @@ section ul h4{
   box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7);
 }
 
-/* .liequipo:nth-last-child(-n+3){ 
-  
-  box-shadow: none;
-  background: none;
-  box-shadow: none;
-text-align: center;} */
-
 .liequipo img{
   width: 100%; 
   height: 100%;
   object-fit: cover;
   object-position: top;
-  /* margin-bottom: 2vh; */
-  /* opacity: 10%; */
 }
 
-.liequipo:nth-child(4) div{
-  transform:rotate(4deg);
-  position:relative;
-  top:-60px;
-  left:-30px;
-  min-height: 45vh;
-  min-width: 30vw;
-  box-shadow: 2px 2px 5px rgba(33,33,33,.7);
-  transition: transform .15s linear;
-  background: #ffc;
-  
-  z-index: 2;
-  padding: 15px;
-  
-}
-
-.liequipo:nth-child(4) div p{
-  font-family: 'Reenie Beanie';
-  font-size: 1.5rem;
-  text-align: justify;
-  padding: 1vh;
-}
-
-.liequipo:nth-child(4) div h2{
-  text-align: center;
-  font-family: 'Reenie Beanie';
-  font-size: 2.5rem;
-  font-weight: bold;
-}
-
-.liequipo:nth-child(4) div:hover, .liequipo:nth-child(4) div:focus{
-  box-shadow: 3px 3px 7px rgba(33,33,33,.7);
-  transform: rotate(4deg) scale(1.03);
-  position:relative;
-  
-  transition: transform .15s linear;
-}
 
 /* ===================================================
    NOVEDADES
    =================================================== */
 
   .divnovedades{
-  /*list-style: none;*/
+
   height: calc(45vh); 
   width: calc(45vh*2); 
-  /* display: grid; */
-  /* grid-template-columns: repeat(2, 1fr); */
-  /* grid-template-rows: 1fr; */
-  /* gap: 5px 60px; */
 
 }
 
@@ -486,15 +416,7 @@ text-align: center;} */
   background-color: #1c294a ;
 }
 
-.carousel-item{
-  /* display: flex; */
-  /* justify-content:center; */
-  /* align-items:flex-end; */
-}
-
 .divarticulo{
-  /*list-style:none;
-  text-decoration:none;*/
   color:black;
   margin: 0;
   padding:15px;
@@ -507,10 +429,8 @@ text-align: center;} */
 }
 
 #btnnovedades{
-  /* margin-top: 5vh; */
   background-color: #253864;
   color: white;
-  /* grid-column: span 2; */
   padding:10px;
   border-radius: 10px;
 }
@@ -554,24 +474,7 @@ text-align: center;} */
         justify-content: center;
         position:relative;
         text-align: start;
-        border-radius: 15px;
-        /* font-size: 18px; */
-        /* display:-webkit-box;
-        display:-ms-flexbox;
-        display:-webkit-flex;
-        -webkit-box-pack: center;
-        -ms-flex-pack: center;
-        -webkit-justify-content:center;
-        justify-content: center;
-        -webkit-box-align: center;
-        -ms-flex-align: center;
-        -webkit-align-items:center;
-        -align-items:center;
-        background: white;
-        display: flex;
-        justify-content: center;
-        align-items: center; */
-        
+        border-radius: 15px;      
         column-gap:1vw;
       }
 
@@ -704,22 +607,71 @@ text-align: center;} */
   /* opacity: 10%; */
 }
 
+/* ===================================================
+   FOOTER
+   =================================================== */
+
+.ulpiePagina{
+  list-style: none;
+  height: 92vh; 
+  width: 100vw; 
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(1fr);
+  z-index: 2;
+  margin: 0;
+  padding: 0;
+  /* border-style: double; */
+  /* border-color: #000; */
+}
+
+footer ul .licontacto{
+  list-style:none;
+  text-decoration:none;
+  color:white;
+  /* background:#ffc; */
+  background-color: #253864;
+  padding:0;
+  /* box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7); */
+  text-align: center;
+  display:flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 12VH;
+}
+
+footer ul .licontacto a{
+  color:white;
+}
+
+footer ul .liformulario{
+  list-style:none;
+  text-decoration:none;
+  color:#000;
+  /* background:#ffc; */
+  background-color:  #253864;
+  padding:0;
+  /* box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7); */
+  text-align: center;
+}
+
+
 
 /* ===================================================
    DISPLAY RESPONSIVE
    =================================================== */
 
-@media (width <= 1100px) {
+@media (width <= 1050px) and (orientation:portrait){
   
   #inicio img{
-  height: 65vh; 
-  width: auto;
-  display: block; 
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
 
   }
 
   #inicio{
-  height: 65vh;  
+  height: 90vh;  
   background-color: #253864;
   align-items: center;
 
@@ -728,7 +680,7 @@ text-align: center;} */
  main {
   display: grid;
   /* grid-template-columns: 1fr; */
-  grid-template-columns: 90vw 10vw;
+  grid-template-columns: 100vw;
   grid-template-rows: repeat(8,90vh);
 }
 
@@ -810,6 +762,13 @@ section ul .long_wide img{
 }
 
 
+.accordion{
+  font-size: 0.7em;
+}
+
+.panel p{
+  font-size: 0.7em;
+}
 
 #novedades .container{
         /* display: flex; */
@@ -930,3 +889,168 @@ section ul .long_wide img{
 
 }
 
+@media (width <= 1100px) and (orientation:landscape){
+  
+  #ul-navbar {
+  gap: 2px;
+}
+
+  #inicio img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  }
+
+  #inicio{
+  height: 90vh;  
+  background-color: #253864;
+  align-items: center;
+  }
+
+ main {
+  display: grid;
+  grid-template-columns: 100vw;
+  grid-template-rows: repeat(8,90vh);
+}
+
+.barravertical{
+  background-color: #253864;
+  max-width: 10vw;
+  grid-row: span 6;
+  z-index: 1;
+} 
+
+.tarjeta{
+  background-color: snow;
+  height: 70vh;
+  width: 80vw;
+  display: flex;
+}
+
+#porqueelegirnos{
+  align-items:center;
+  justify-content: center;
+ }
+
+#serviciosparaempresas{
+  scroll-margin-top:15vh;
+  height: 92vh;
+  display: flex;
+  justify-content: center;
+  align-items:flex-start;
+  padding: 2vh;
+ }
+
+ #serviciosparapersonas{
+  scroll-margin-top:15vh;
+  display: flex;
+  justify-content: center;
+  align-items:flex-start;
+  padding:2vh;
+ }
+
+.ulservicios{
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows:1fr;
+  height:20vh;
+  gap:3vh;
+  margin:0;
+  padding:0;
+}
+
+section ul .long-wide{
+  text-align: center;
+}
+
+section ul .long_wide img{
+  height: auto;
+  max-width: 30vw;
+}
+
+.accordion{
+  font-size: 0.7em;
+}
+
+.panel p{
+  font-size: 0.7em;
+}
+
+#novedades .container{
+        width: 80%;
+        height: 65vh;
+}
+
+.container .card-body h5{
+  font-size: medium;
+}
+
+#novedades .container .swiper-slide img{
+  max-height: 12vh;
+}
+
+
+ #nuestroequipo{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  }
+
+.ulequipo{
+  list-style: none;
+  height: auto;
+  width: 80vw; 
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  grid-template-rows: 1fr;
+  gap: 3vh;
+  margin:0;
+  padding:0;
+}
+
+.liequipo{
+  height: 50vh;
+}
+
+.liequipo img{
+  width: 100%; 
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+
+.carousel-inner{
+  min-width: 90vw;
+  min-height: 60vh;
+}
+
+.carousel-item{
+  min-width: 90vw;
+  min-height: 60vh;
+}
+
+.card{
+  min-height: 60vh;
+}
+
+.ultestimonios{
+  grid-template-columns: repeat(2,1fr);
+  grid-template-rows: 60vh;
+  height:80vh;
+  gap:3vh;
+  margin:0;
+  padding:0;
+}
+
+#titulotestimonios{
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.litestimonios{
+  grid-column: span 1;
+  grid-row:span 3;
+}
+
+
+}
