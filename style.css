@@ -56,25 +56,15 @@ body {
 }
 
 .nav-link {
-  /* color: #FFD700; */
   color: white;
   text-decoration: none;
   font-family: 'Inter';
   font-size: 14px;
-  /* font-weight: bold; */
   transition: color 0.15s ease;
   padding-left: 15px;
-  /* margin: 8px; */
 }
 
-#btnContacto{
-  background-color: #1c294a;
-  color:white;
-}
 
-/* ===================================================
-   SOLUCIÓN - Bloque 6: hover y logo
-   =================================================== */
 .nav-link:hover {
   color: white;
   background-color: #253864;
@@ -84,30 +74,15 @@ body {
   /* text-decoration: underline; */
 }
 
-.logo img{
-  padding: 0;
- }
-
- 
 
 /* ===================================================
-   MAIN - formateo del GRID y barra vertical
+   MAIN - formateo del GRID
    =================================================== */
 
-main {
+main{
   display: grid;
-  /* grid-template-columns: 1fr; */
   grid-template-columns: 100vw;
   grid-template-rows: repeat(8,92vh);
-}
-
-.barravertical1{
-  
-  background-color: #253864;
-  max-width: 12vw;
-  grid-row: span 6;
-  
-  z-index: 1;
 }
 
 
@@ -132,6 +107,7 @@ main {
   width: 100; 
   height: 100;
   object-fit:cover;
+  z-index: 3;
   }
  
 #frontcard{
@@ -146,11 +122,9 @@ main {
  #inicio h1{
   font-family:'Nanum Myeongjo',Georgia,"Times New Roman",serif ;
   text-transform: uppercase;
-  font-size:2.5em;
+  font-size:3em;
   line-height: 1.8em;
-  /* color: #0F172A; */
   color: white;
-  /* color: #B59410; */
   font-weight: lighter;
   letter-spacing: 0.05em;
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.95);
@@ -173,37 +147,37 @@ main {
    PORQUE ELEGIRNOS
    =================================================== */
 
-
 #porqueelegirnos{
   scroll-margin-top: 8vh;
-  /* min-height: 92vh; */
   display: flex;
   justify-content: center;
   align-items: center;
  }
 
 .tarjeta{
-  background-color: snow;
-  height: 60vh;
-  width: 50vw;
+  height: 50vh;
+  width: 70vw;
   display: flex;
+  /* background-color: white; */
 }
 
-.barradecorativa{
-  flex-grow: 1;
-  background-color: #1b294a;
-  max-width: 2vh;
+/* .barradecorativa{
+  background-color:#253864;
+  width: 5vw;
   margin: 10px;
-}
+} */
 
 .textotarjeta{
+  font-family:'Nanum Myeongjo',Georgia,"Times New Roman",serif ;
   flex-grow: 1;
   margin: 10px;
   padding: 20px;
+  font-size: 2em;
+  text-align: justify;
 }
 
 /* ===================================================
-   SECCIONES
+   SERVICIOS
    =================================================== */
 
 
@@ -213,7 +187,14 @@ main {
   display: flex;
   justify-content: center;
   align-items: center;
+  background-image: url("/images/empresa1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: hsl(217, 3%, 45%);
+  background-blend-mode: lighten;
  }
+
 
  #serviciosparapersonas{
   scroll-margin-top: 8vh;
@@ -221,81 +202,23 @@ main {
   display: flex;
   justify-content: center;
   align-items: center;
+  background-image: url("/images/familia.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: hsl(217, 3%, 45%);
+  background-blend-mode: lighten;
  }
-
- #nuestroequipo{
-  scroll-margin-top: 8vh;
-  height: 92 vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-   }
-
- #testimonios{
-  scroll-margin-top: 8vh;
-  height: 92vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  /*grid-column: span 2;*/
- }
-
-#novedades{
-  position: relative;
-  scroll-margin-top: 8vh;
-  height: 92vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  /*grid-column: span 2;*/
-  flex-direction: column;
-  }
-
-
-
- #piePagina{
-  scroll-margin-top: 8vh;
-  height: 92vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  /*grid-column: span 2;*/
- }
-
-/* ===================================================
-   BLOQUE DE 2 TARJETAS
-   =================================================== */
 
 .ulservicios{
   list-style: none;
-  height: calc(70vh + 12px*2); 
-  width: calc(25vw*3 + 12px*2); 
+  height: 60vh; 
+  width: 45vw; 
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  grid-template-rows: repeat(1fr);
-  gap: 12px;
+  grid-template-columns: 1fr;
+  grid-template-rows: 10vh 60vh;
+  gap: 25px;
   z-index: 2;
-  /* border-style: double; */
-  /* border-color: #000; */
-}
-
-section ul .long_wide{
-  list-style:none;
-  text-decoration:none;
-  color:#000;
-  /* background:#ffc; */
-  background: white;
-  /* padding:1em; */
-  /* box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7); */
-  text-align: center;
-}
-
-section ul .long_wide img{
-  /* grid-row: span 2; */
-  /* grid-column: span 2; */
-  max-height: 60vh;
-  width: auto;
-  margin-top: 8px;
 }
 
 section ul p{
@@ -305,43 +228,36 @@ section ul p{
   text-justify: auto;
 }
 
-section ul h4{
-  padding: 0 10px 0 10px;
-}
 
-.tituloFoto{
-  text-align: center;
-  background-color: #253864;
+.litituloservicios p{
+   font-family:'Nanum Myeongjo',Georgia,"Times New Roman",serif ;
+   font-size: 2.5em;
+   text-align: center;
+   background-color:#1c294a;
   color: white;
+  border-radius: 10px;
 }
 
-/*.liequipo:nth-child(n+4){ 
-  padding: 10px;
-  box-shadow: none;
-  margin-top: 2px;
-  text-align: center;
-  background-color: white;}*/
 
 .accordion {
-  background-color: #253864;
+  background-color:#1c294a;
   color: white;
   cursor: pointer;
   padding: 1em;
   width: 100%;
-  border: none;
   text-align: left;
   outline: none;
   font-size: 1em;
   transition: 0.4s;
-  box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7);
+  border: #000;
 }
 
 .accordion.active{
-  background-color: #1c294a;
+  background-color:#253864;
 } 
 
 .accordion:hover {
-  background-color: #1c294a;
+  background-color:#253864;
 }
 
 .accordion:after {
@@ -366,30 +282,33 @@ section ul h4{
   box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7);
 }
 
-
 /* ===================================================
-   BLOQUE DE TARJETAS  3 FOTOS Y NOTA
+   NUESTRO EQUIPO
    =================================================== */
+
+#nuestroequipo{
+  scroll-margin-top: 8vh;
+  height: 92 vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
 .ulequipo{
   list-style: none;
-  height: 50vh; 
+  height: 70vh; 
   width: calc(25vw*3); 
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: 1fr;
-  gap: 5px 35px;
+  grid-template-rows: 10vh 60vh;
+  gap: 30px 35px;
 }
 
 .liequipo{
-  height: 50vh;
+  height: 55vh;
   list-style:none;
   text-decoration:none;
-  color:black;
   margin: 0;
-  padding:15px;
-  /* background: snow; */
-  box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7);
 }
 
 .liequipo img{
@@ -397,148 +316,37 @@ section ul h4{
   height: 100%;
   object-fit: cover;
   object-position: top;
-}
-
-
-/* ===================================================
-   NOVEDADES
-   =================================================== */
-
-  .divnovedades{
-
-  height: calc(45vh); 
-  width: calc(45vh*2); 
-
-}
-
-.carbtn{
-  justify-content: space-between;
-  background-color: #1c294a ;
-}
-
-.divarticulo{
-  color:black;
-  margin: 0;
-  padding:15px;
-  background: snow;
-  box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7);
-}
-
-#novedades h1{
-  margin-bottom: 5vh;
-}
-
-#btnnovedades{
-  background-color: #253864;
-  color: white;
-  padding:10px;
   border-radius: 10px;
 }
 
-#divsuscripcion{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  /*background-color: aqua;*/
-  gap: 60px;
+.liequipo p{
+ font-size: 1em;
+ font-weight: bold;
+ text-align: center;
 }
 
-/* #textsuscripcion h4{
-  padding:5px;
-} */
-
-#fboletin{
-  padding: 10px;
-  width: 20vw;
+.litituloequipo{
+   grid-column: span 3;
 }
 
-#btnboletin{
-  padding: 10px;
+.litituloequipo p{
+   font-family:'Nanum Myeongjo',Georgia,"Times New Roman",serif ;
+   font-size: 2.5em;
+   text-align: center;
 }
-
-.container .swiper-container{
-        width: 100%;
-        height: 100%;
-        /* margin:10px; */
-      }
-
-      /* .container .swiper-container .swiper-wraper{
-        width: 100%;
-        height: 100%;
-        
-      } */
-
-      .container .swiper-slide {
-        /* width:25vw !important; */
-        display: flex;
-        justify-content: center;
-        position:relative;
-        text-align: start;
-        border-radius: 15px;      
-        column-gap:1vw;
-      }
-
-      .container .swiper-slide img {
-        display: block;
-        width: 100%; 
-        max-height: 23vh;
-        object-fit:fill;
-      }
-
-      .container .card-body a{
-        padding: 10px;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
-        background-color: #253864;
-        border-color: #253864;
-        border-radius: 10px;
-        color: white;
-        text-decoration: none;
-      }
-
-      #novedades .container{
-        /* display: flex; */
-        /* justify-content: center; */
-        /* align-items: center; */
-        width: 85%;
-        padding:10px 40px;
-        overflow-x: hidden;
-      }
-
-      /* .card img .card-img-top{
-        display:block;
-        height: 25vh !important;
-        
-        object-fit:cover !important;
-        
-      } */
-
-      .container .card-body{
-        display: flex;
-        flex-direction: column;
-        justify-content:space-between;
-        /* align-items: center; */
-        /* justify-content: center; */
-        /* padding: 20px; */
-      }
-
-      .swiper-button-next{
-        color: #000 !important;
-        /* right: 2vw; */
-      }
-
-      .swiper-button-prev{
-        color: #000 !important;
-        /* left: 0.5vw; */
-
-      }
-
 
 /* ===================================================
    TESTIMONIOS
    =================================================== */
 
+#testimonios{
+  scroll-margin-top: 8vh;
+  height: 92vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /*grid-column: span 2;*/
+ }
 
 .ultestimonios{
   list-style: none;
@@ -546,35 +354,22 @@ section ul h4{
   width: calc(60vw); 
   display: grid;
   grid-template-columns: repeat(2,1fr);
-  grid-template-rows: 60vh;
-  gap: 5px 35px;
+  grid-template-rows: 10vh 60vh;
+  gap: 10px 35px;
   margin:0;
   padding:0;
   text-align: center;
 }
 
-.titulotestimonios{
-  grid-column: 1/3;
-  /* display: flex; */
-  /* justify-content: center; */
-  /* align-items: center; */
-  text-align: center;
-  /* vertical-align: middle; */
-
-
-  /* background-color: #253864; */
-  /* color: white; */
-  
-  padding:10px;
-  box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7);
+.lititulotestimonios{
+   grid-column: span 2;
 }
 
-.textotitulotestimonios{
-  background-color: #253864;
-  color: white;
-  margin: 3px;
-  /* padding:0px; */
- }
+.lititulotestimonios p{
+   font-family:'Nanum Myeongjo',Georgia,"Times New Roman",serif ;
+   font-size: 2.5em;
+   text-align: center;
+}
 
 
 .litestimonios{
@@ -582,24 +377,14 @@ section ul h4{
   flex-direction: column;
   justify-content:space-between;
   align-items: center;
-  /* background-color: aqua; */
   z-index: 2;
   list-style:none;
   text-decoration:none;
   color:black;
   margin: 0;
   padding:2vw;
-  /* background: snow; */
-  /* box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7); */
-  /* opacity: 1; */
-  /* transform: translateX(90vw);
-  transition: opacity 1.2s ease, transform 1.2s ease; */
 }
 
-.litestimonios.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
 
 .litestimonios img{
   width: 15vw; 
@@ -607,9 +392,104 @@ section ul h4{
   /* opacity: 10%; */
 }
 
+.litestimonios p{
+  font-weight: bold;
+}
+
+/* ===================================================
+   NOVEDADES
+   =================================================== */
+
+
+#novedades{
+  position: relative;
+  scroll-margin-top: 8vh;
+  height: 92vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  }
+
+
+#novedades .container{
+  width: 85%;
+  padding:10px 40px;
+  overflow-x: hidden;
+}
+
+.textotitulonovedades{
+  font-family:'Nanum Myeongjo',Georgia,"Times New Roman",serif ;
+  font-size: 2.5em;
+  text-align: center; 
+}
+
+
+.container .swiper-container{
+  width: 100%;
+  height: 100%;
+}
+
+.container .swiper-slide {      
+  display: flex;
+  justify-content: center;
+  position:relative;
+  text-align: start;
+  border-radius: 15px;      
+  column-gap:1vw;
+}
+
+.container .swiper-slide img {
+  display: block;
+  width: 100%; 
+  max-height: 23vh;
+  object-fit:fill;
+}
+
+.container .card-body a{
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color:#1c294a;
+  border-color:#1c294a;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.container .card-body a:hover{
+  background-color:#253864;
+  border-color:#253864;
+}
+
+.container .card-body{
+  display: flex;
+  flex-direction: column;
+  justify-content:space-between;
+}
+
+.swiper-button-next{
+  color: #000 !important;
+}
+
+.swiper-button-prev{
+  color: #000 !important;
+}
+
+
 /* ===================================================
    FOOTER
    =================================================== */
+
+
+ #piePagina{
+  scroll-margin-top: 8vh;
+  height: 92vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ }
 
 .ulpiePagina{
   list-style: none;
@@ -621,15 +501,12 @@ section ul h4{
   z-index: 2;
   margin: 0;
   padding: 0;
-  /* border-style: double; */
-  /* border-color: #000; */
 }
 
 footer ul .licontacto{
   list-style:none;
   text-decoration:none;
   color:white;
-  /* background:#ffc; */
   background-color: #253864;
   padding:0;
   /* box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7); */
@@ -644,24 +521,55 @@ footer ul .licontacto a{
   color:white;
 }
 
+
 footer ul .liformulario{
-  list-style:none;
-  text-decoration:none;
-  color:#000;
-  /* background:#ffc; */
-  background-color:  #253864;
-  padding:0;
-  /* box-shadow: 0.5px 0.5px 2px rgba(33,33,33,.7); */
-  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #253864;
+  color: white;
+  padding-top: 8vh;
 }
 
+
+
+form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  height: 80%;
+  width: 80%;
+  /* width:auto; */
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    outline: none;
+    /* gap: 5vh; */
+  }
+
+  textarea{
+    width: 100%;
+    height: 70%;
+    padding: 5px;
+    outline: none;
+  }
+
+  input[type="submit"] {
+    width:30%;
+    border-radius: 10px;
+
+}
 
 
 /* ===================================================
    DISPLAY RESPONSIVE
    =================================================== */
 
-@media (width <= 1050px) and (orientation:portrait){
+@media (width <= 1000px) and (orientation:portrait){
   
   #inicio img{
   width: 100%;
@@ -671,7 +579,7 @@ footer ul .liformulario{
   }
 
   #inicio{
-  height: 90vh;  
+  height: 92vh;  
   background-color: #253864;
   align-items: center;
 
@@ -681,84 +589,53 @@ footer ul .liformulario{
   display: grid;
   /* grid-template-columns: 1fr; */
   grid-template-columns: 100vw;
-  grid-template-rows: repeat(8,90vh);
-}
-
-.barravertical{
-  
-  background-color: #253864;
-  max-width: 10vw;
-  grid-row: span 6;
-  
-  z-index: 1;
-} 
-
-.tarjeta{
-  background-color: snow;
-  height: 70vh;
-  width: 80vw;
-  display: flex;
+  grid-template-rows: repeat(6,93vh);
 }
 
 #porqueelegirnos{
-  /* scroll-margin-top:0; */
-  /* height: 92vh; */
-  /* display: flex; */
-  /* justify-content: center; */
+  display: flex;
   align-items:center;
   justify-content: center;
-  /* padding: 2vh; */
  }
 
+.tarjeta{
+  height: 70vh;
+  width: 80vw;
+  display: flex;
+  align-items: center;
+}
 
-
+.textotarjeta{
+  font-size: 1.5em;
+}
 
 
 
 #serviciosparaempresas{
-  /* scroll-margin-top:0; */
-  height: 92vh;
+  height: 93vh;
   display: flex;
-  justify-content: center;
-  align-items:flex-start;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items:center;
   padding: 2vh;
  }
 
  #serviciosparapersonas{
-  /* scroll-margin-top:0; */
-  /* height: 92vh; */
   display: flex;
-  justify-content: center;
-  align-items:flex-start;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items:center;
   padding:2vh;
  }
 
 .ulservicios{
-  grid-template-columns: 1fr;
-  grid-template-rows:repeat(2,1fr);
-  height:27vh;
-  gap:3vh;
-  margin:0;
-  padding:0;
-}
-
-section ul .long-wide{
-  /* display:flex; */
-  /* flex-direction: column; */
-  /* justify-content: center; */
-
-  /* align-items: center; */
-  text-align: center;
-
-}
-
-section ul .long_wide img{
-  /* grid-row: span 2; */
-  /* grid-column: span 2; */
-  height: auto;
-  max-width: 72vw;
-  /* text-align: center; */
-
+  /* grid-template-columns: 1fr;
+  grid-template-rows:repeat(2,1fr); */
+  height:100%;
+  width: 100%;
+  gap:10vh;
+  margin:3vh;
+  padding:3vh;
 }
 
 
@@ -771,9 +648,6 @@ section ul .long_wide img{
 }
 
 #novedades .container{
-        /* display: flex; */
-        /* justify-content: center; */
-        /* align-items: center; */
         width: 80%;
         height: 45vh;
 }
@@ -784,108 +658,86 @@ section ul .long_wide img{
 
 #novedades .container .swiper-slide img{
   max-height: 12vh;
-  /* width:auto; */
 }
 
 
  #nuestroequipo{
-  /* min-height: 135vh;   */
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  /* padding:2vh; */
-  /* height: 120vh; */
+  justify-content: flex-start;
+  margin:0;
+  padding:0;
+  
   }
 
 .ulequipo{
-  list-style: none;
-  height: auto;
-  /* height: calc(45vh*3);  */
-  width: 50vw; 
-  display: grid;
-  grid-template-columns: 1fr;
-  grid-template-rows: repeat(2,1fr);
-  gap: 3vh;
-  margin:0;
-  padding:0;
+  /* list-style: none; */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap:0;
+  width: 90%;
+}
+
+.litituloequipo p{
+  font-size: 2em;
+  margin: 0;
+  padding: 0;
+
 }
 
 .liequipo{
-  height: 25vh;
+  height: 20vh;
+  text-align: center;
+  margin:3.5vh;
 }
 
+.liequipo p{
+  padding: 0;
+}
+
+
 .liequipo img{
-  width: 100%; 
+  width: 55%; 
   height: 100%;
   object-fit: cover;
   object-position: top;
-  /* padding-bottom: 2vh; */
-  /* padding: 1vw; */
-  /* box-shadow: 2px 2px 5px rgba(33,33,33,.7); */
-  /* opacity: 10%; */
 }
 
-.liequipo:nth-child(4){
-  box-shadow: none;
-  /* max-height: 10vh; */
-  /* grid-column: 1/3; */
-  /* height: 25vh; */
-}
-
-.liequipo:nth-child(4) div{
-  /* grid-column:span 2; */
-  /* grid-row: 3/span 1; */
-  /* transform:rotate(-4deg); */
-  /* position:relative; */
-  /* top:-25vh; */
-  /* left:10vw; */
-
-  min-height:25vh;
-  width: 70vw;
-  box-shadow: none;
-  /* transition: transform .15s linear; */
-  background: #ffc;
-  box-shadow: 2px 2px 5px rgba(33,33,33,.7);
-  z-index: 2;
-  padding: 15px;
-  /* margin-bottom: 30vh; */
-  
-}
 
 .carousel-inner{
   min-width: 90vw;
-  max-height: 35vh;
+  max-height: 40vh;
 }
 
 .carousel-item{
   min-width: 90vw;
-  max-height: 35vh;
+  max-height: 40vh;
 }
 
 .card{
   /* min-width: 70vw; */
-  max-height: 35vh;
+  max-height: 40vh;
 }
 
-.ultestimonios{
-  grid-template-columns: 1fr;
-  grid-template-rows: repeat(7,1fr);
-  height:80vh;
-  gap:3vh;
-  margin:0;
-  padding:0;
+.ultestimonios{ 
+  /* list-style: none; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap:0;
+  width: 90%;
 }
 
-#titulotestimonios{
-  grid-column: span 1;
-  grid-row: span 1;
+.litestimonios img{
+  height: 11vh;
 }
 
-.litestimonios{
-  grid-column: span 1;
-  grid-row:span 3;
+.ulpiePagina{
+  display: flex;
+  flex-direction: column;
 }
-
 
 }
 
@@ -921,10 +773,14 @@ section ul .long_wide img{
 } 
 
 .tarjeta{
-  background-color: snow;
   height: 70vh;
   width: 80vw;
   display: flex;
+}
+
+.textotarjeta{
+  font-size: 1.5em;
+  align-items: center;
 }
 
 #porqueelegirnos{
@@ -958,15 +814,6 @@ section ul .long_wide img{
   padding:0;
 }
 
-section ul .long-wide{
-  text-align: center;
-}
-
-section ul .long_wide img{
-  height: auto;
-  max-width: 30vw;
-}
-
 .accordion{
   font-size: 0.7em;
 }
@@ -988,7 +835,6 @@ section ul .long_wide img{
   max-height: 12vh;
 }
 
-
  #nuestroequipo{
   display: flex;
   align-items: center;
@@ -997,18 +843,18 @@ section ul .long_wide img{
 
 .ulequipo{
   list-style: none;
-  height: auto;
+  height: 80vh;
   width: 80vw; 
   display: grid;
   grid-template-columns: repeat(3,1fr);
-  grid-template-rows: 1fr;
+  grid-template-rows: 15vh 40vh;
   gap: 3vh;
   margin:0;
   padding:0;
 }
 
 .liequipo{
-  height: 50vh;
+  height: 40vh;
 }
 
 .liequipo img{
@@ -1035,22 +881,20 @@ section ul .long_wide img{
 
 .ultestimonios{
   grid-template-columns: repeat(2,1fr);
-  grid-template-rows: 60vh;
-  height:80vh;
+  grid-template-rows: 15vh 40vh;
+  height:85vh;
+  width: 100%;
   gap:3vh;
   margin:0;
   padding:0;
 }
 
-#titulotestimonios{
-  grid-column: span 1;
-  grid-row: span 1;
+.litestimonios{
+  /* width: 40vw; */
+
 }
 
-.litestimonios{
-  grid-column: span 1;
-  grid-row:span 3;
-}
+
 
 
 }
