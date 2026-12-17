@@ -4,7 +4,7 @@
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+  box-sizing: border-box; 
 }
 
 html{
@@ -187,7 +187,7 @@ main{
   display: flex;
   justify-content: center;
   align-items: center;
-  background-image: url("images/empresa1.jpg");
+  background-image: url("/images/empresa1.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -202,7 +202,7 @@ main{
   display: flex;
   justify-content: center;
   align-items: center;
-  background-image: url("images/familia.jpg");
+  background-image: url("/images/familia.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
